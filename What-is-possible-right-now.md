@@ -6,7 +6,7 @@ There are various attempt in Fire Emblem Fates ROM hacking, but all of them are 
 * Change battle animation via file replacement (by [Linkmstr](https://www.youtube.com/user/TheRealLinkmstr))
 * Change in-game character portrait (by [Cellenseres](https://twitter.com/Cellenseres))
 * Add more support to the game (by [UnassumingVenusaur](http://gbatemp.net/members/unassumingvenusaur.375716/))
-* Change map data (unit data and distribution, by [DeathChaos25](http://gbatemp.net/members/deathchaos25.374022/))
+* Change map data (unit data and distribution, by [DeathChaos25](http://gbatemp.net/members/deathchaos25.374022/), example [here](http://serenesforest.net/forums/index.php?showtopic=60475))
 * Restore swimsuit content in US version (by DeathChaos25)
 * Make Amiibo units and capturable bosses recruitable via My Castle (by DeathChaos25 and [RainThunder]((http://gbatemp.net/members/rainthunder.307560/)))
 * Unlock Hero battles and paralogues by default (by RainThunder)
