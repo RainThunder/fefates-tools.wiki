@@ -1,7 +1,7 @@
 There are various attempt in Fire Emblem Fates ROM hacking, but all of them are scattered somewhere around the Internet, make it difficult to find.
 
 # List of major ROM hacking things that have already been done:
-* Edit text files (with [SciresM's FEAT](https://github.com/SciresM/FEAT/releases)
+* Edit text files (with [SciresM's FEAT](https://github.com/SciresM/FEAT/releases))
 * Extract CGs, unit sprites, model textures, Live2D model from the game (with SciresM's FEAT)
 * Change battle animation via file replacement (by [Linkmstr](https://www.youtube.com/user/TheRealLinkmstr))
 * Change in-game character portrait (by [Cellenseres](https://twitter.com/Cellenseres))
