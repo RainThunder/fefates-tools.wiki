@@ -24,3 +24,4 @@ Minor stuff (like change a character's gender) are not documented here. They are
 * Fire Emblem Fates undub by mauste (can be found on that iso site).
 * Fire Emblem Fates reverse dub by Raytwo (can be found on that iso site).
 * [Fire Emblem Fates playable character DLC](http://serenesforest.net/forums/index.php?showtopic=62626)
+* [Fire Emblem Fates Polyamory Patch (WIP)](http://gbatemp.net/threads/fire-emblem-fates-polyamory-patch-wip.423852/)
