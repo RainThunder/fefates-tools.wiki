@@ -29,7 +29,7 @@ Image file. [ctpktool](https://github.com/polaris-/ctpktool/releases) still has 
 Live2D data in [JSON](http://www.json.org/) format. Can be edited using any text editor.
 
 # LZ
-Compressed file. [FEAT](https://github.com/SciresM/FEAT) can be used for decompression, while DSDecmp, lzx, BatchLZ77 can be used to recompress.
+Compressed file. [FEAT](https://github.com/SciresM/FEAT) can be used for decompression, while [BatchLZ77](http://filetrip.net/nds-downloads/utilities/download-batchlz77-1-3-f11736.html) / [DSDecmp4](http://www.romhacking.net/utilities/789/) / [lzx](http://www.romhacking.net/utilities/826/) can be used to recompress.
 
 # MOC
 Live2D model.
