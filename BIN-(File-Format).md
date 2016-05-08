@@ -49,7 +49,7 @@ The end region of all official .bin files only contains labels. Each label is a 
 | 0x20 | 0x1EE88 | Data region |
 | 0x1EEA8 | 0x1264 * 4 | Pointer region 1 |
 | 0x23838 | 0x519 * 8 | Pointer region 2 |
-| 0x26100 | 0x32FF7 - 0x26100 | Label region |
+| 0x26100 | 0xCEF7 | Label region |
 
 ## Pointer region 1: List of all pointers in the data region.
 | Offset | Value | +0x20 | Data region | +0x20 | Description |
@@ -85,7 +85,7 @@ Because .bin file format is pointer-based, it's possible to redirect the pointer
 * *castle/castle_food.bin*: Food resources data
 * *castle/castle_gemstone.bin*: Gemstone resources data
 * *face/FaceData.bin*: All data of character portrait. This data is used in [FEITS](https://github.com/SciresM/FEITS).
-* All file in *asset* folder: All character's assets.
+* All file in *asset* folder: All assets.
 
 ## DLC
 * *fst.bin*: Store the list of files in the DLC.
