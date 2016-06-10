@@ -14,6 +14,8 @@ There are various attempt in Fire Emblem Fates ROM hacking, but all of them are 
 * Unlock Hero battles and paralogues by default (by RainThunder)
 * Port DLC from Japanese version to English version (by RainThunder)
 * Custom playable character DLC (by DeathChaos25)
+* Script editing (by DeathChaos25)
+* Custom paralogue (by thane98)
 
 Minor stuff (like change a character's gender) are not documented here. They are most likely found in the modules in this repository.
 
@@ -26,3 +28,5 @@ Minor stuff (like change a character's gender) are not documented here. They are
 * [Fire Emblem Fates playable character DLC](http://serenesforest.net/forums/index.php?showtopic=62626).
 * [Fire Emblem Fates Polyamory Patch (WIP)](http://gbatemp.net/threads/fire-emblem-fates-polyamory-patch-wip.423852/).
 * [Fire Emblem Fates Re-localized Second Gen S supports](https://gbatemp.net/threads/fire-emblem-fates-re-localized-second-gen-s-supports.426325/).
+* [Fire Emblem Fates playable character DLC 2](https://gbatemp.net/threads/release-fe-fates-playable-bosses-dlc-collection.428600/).
+* [Fire Emblem Fates custom paralogue](https://gbatemp.net/threads/release-fire-emblem-fates-custom-paralogues.429952/).
