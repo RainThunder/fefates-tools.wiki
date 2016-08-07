@@ -32,3 +32,4 @@ Minor stuff (like change a character's gender) are not documented here. They are
 * [Fire Emblem Fates playable character DLC 2](https://gbatemp.net/threads/release-fe-fates-playable-bosses-dlc-collection.428600/).
 * [Fire Emblem Fates Revelation unit buff patch](https://gbatemp.net/threads/fire-emblem-fates-revelation-unit-buff-patch.429594/).
 * [Fire Emblem Fates custom paralogue](https://gbatemp.net/threads/release-fire-emblem-fates-custom-paralogues.429952/).
+* [Fire Emblem Fates Conquest character recruitment swap](https://gbatemp.net/threads/fire-emblem-fates-conquest-character-recruitment-swap.434050/)
