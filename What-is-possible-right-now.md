@@ -17,6 +17,7 @@ There are various attempt in Fire Emblem Fates ROM hacking, but all of them are 
 * Script editing (by DeathChaos25)
 * Custom paralogue (by thane98)
 * Allow Corrin to unlock all Children paralogues on all routes (By MsMidnight)
+* Randomization (by thane98)
 
 Minor stuff (like change a character's gender) are not documented here. They are most likely found in the modules in this repository.
 
