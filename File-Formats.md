@@ -1,13 +1,17 @@
-Various file formats are used in the game. There are some useful tools that can be used to deal with those file formats.
+This article list various file formats which are used in Fire Emblem Fates. There are some useful tools that can be used to deal with those file formats.
 
 # AAC
 Sound files. Any sound file converter can be used.
 
 # ARC
-Archive files. [FEAT](https://github.com/SciresM/FEAT) can extract those files, while [FEIF_ARC](https://github.com/GovanifY/FEIF_ARC) extract and repack the ARC files.
+Archive files. Files with ARC extension are commonly found in various 3DS games, but they are in completely different format than Fire Emblem Fates' ARC files. ARC files in Awakening and Fates are used to store multiple files, mostly images and models.
+
+[FEAT](https://github.com/SciresM/FEAT) can extract those files, while [FEIF_ARC](https://github.com/GovanifY/FEIF_ARC) are able to extract and repack them.
 
 # BIN
-Data files. Text files in *m* folder can be extracted using [FEAT](https://github.com/SciresM/FEAT).
+Data files. For detailed documentation of this file format, see [BIN (File Format)](https://github.com/RainThunder/fefates-tools/wiki/BIN-(File-Format))
+
+Text files in *m* folder can be extracted using [FEAT](https://github.com/SciresM/FEAT).
 
 # BCH
 3D Model. [Ohana3DS](https://github.com/gdkchan/Ohana3DS) can extract the textures, and view the model.
