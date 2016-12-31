@@ -21,7 +21,7 @@ There are various attempt in Fire Emblem Fates ROM hacking, but all of them are 
 Minor stuff (like change a character's gender) are not documented here. They are most likely found in the modules in this repository.
 
 # Projects
-* [Fire Emblem If Fanslation](http://serenesforest.net/forums/index.php?showtopic=56220)
+* [Fire Emblem If Fanslation](http://serenesforest.net/forums/index.php?showtopic=67613)
 * [Fire Emblem Fates expanded same-sex marriage](http://gbatemp.net/threads/fire-emblem-fates-expanded-same-sex-marriage-patch-wip.416109/)
 * [Fire Emblem Fates content restoration](http://serenesforest.net/forums/index.php?showtopic=60728)
 * Fire Emblem Fates undub by mauste (can be found on that iso site).
@@ -33,3 +33,4 @@ Minor stuff (like change a character's gender) are not documented here. They are
 * [Fire Emblem Fates Revelation unit buff patch](https://gbatemp.net/threads/fire-emblem-fates-revelation-unit-buff-patch.429594/).
 * [Fire Emblem Fates custom paralogue](https://gbatemp.net/threads/release-fire-emblem-fates-custom-paralogues.429952/).
 * [Fire Emblem Fates Conquest character recruitment swap](https://gbatemp.net/threads/fire-emblem-fates-conquest-character-recruitment-swap.434050/)
+* [Fire Emblem Fates Legacy character DLC](https://gbatemp.net/threads/release-fe-fates-custom-dlc-legacy-characters.438559/)
