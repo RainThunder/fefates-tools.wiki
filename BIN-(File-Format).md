@@ -89,7 +89,7 @@ Explanation: The value at offset 0x1EEA8 in the GameData.bin file is 0x0. Add th
 # Modification
 Some Nightmare modules in this repository supports in-place editing in the data region for certain files.
 
-Because .bin file format is pointer-based, it's possible to redirect the pointer in certain part of the data region to the end of file, add some data there, then modify the file size in the header. It's the easiest way to expand the data, and is known to work. The first successful modification was done by TildeHat on gbatemp forum. The GameData.bin file in the same-sex marriage project was modified using the same technique. Support table was redirected to the end of file, then custom support was added.
+Because .bin file format is pointer-based, it's possible to redirect the pointer in certain part of the data region to the end of file, add some data there, then modify the file size in the header. It's the easiest way to expand the data, and is known to work. The first successful modification was done by TildeHat on gbatemp forum.<sup>[\[1\]](https://gbatemp.net/threads/fire-emblem-awakening-same-sex-marriage-more.404061/page-14#post-5893912)</sup> The GameData.bin file in the same-sex marriage project was modified using the same technique. Support table was redirected to the end of file, then custom support was added.
 
 However, if you want to add new data that contains pointer, you need to add more pointer to the pointer regions. For GameData.bin editing, it's recommended to use *gamedata_module.py* in this repository to add new data. It automatically resize the file and fixed all pointers.
 
