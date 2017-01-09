@@ -6,6 +6,9 @@
 # DSDecmp4
 * [Download](http://www.romhacking.net/utilities/789/)
 
+# FE14 Dispos Tool
+* [Download](https://gbatemp.net/threads/release-fe14-dispos-tools.455805/)
+
 # FEIF_ARC
 * [Source code](https://github.com/GovanifY/FEIF_ARC)
 
