@@ -35,3 +35,4 @@ Minor stuff (like change a character's gender) are not documented here. They are
 * [Fire Emblem Fates custom paralogue](https://gbatemp.net/threads/release-fire-emblem-fates-custom-paralogues.429952/).
 * [Fire Emblem Fates Conquest character recruitment swap](https://gbatemp.net/threads/fire-emblem-fates-conquest-character-recruitment-swap.434050/)
 * [Fire Emblem Fates Legacy character DLC](https://gbatemp.net/threads/release-fe-fates-custom-dlc-legacy-characters.438559/)
+* [Corrinsexual rebalancing patch](https://gbatemp.net/threads/fe-fates-corrinsexual-rebalancing-patch.459128/)
