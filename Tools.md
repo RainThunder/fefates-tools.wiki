@@ -34,8 +34,15 @@
 # Fire Emblem Archive Tool (FEAT)
 **FEAT** is a tool which support various file formats in Fire Emblem Fates.
 * Developer: SciresM
-* Current version: 1.1
+* Current version: 1.2
 * [Download](https://github.com/SciresM/FEAT/releases)
+
+# Fire Emblem Conversation Editor
+**Fire Emblem Conversation Editor** is a feature-rich
+* Developer: SecretiveCactus
+* Current version: 1.0
+* [Download](https://gitlab.com/secretivecactus/fe-conversation-editor/tags)
+* Support thread: https://gbatemp.net/threads/460908/
 
 # Fire Emblem Fates Support Editor
 **Fire Emblem Fates Support Editor** is a support editor for Fire Emblem Fates.
