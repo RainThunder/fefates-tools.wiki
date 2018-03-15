@@ -1,4 +1,4 @@
-**.bin** is a basic format used to store the data in Fire Emblem: Awakening and Fire Emblem: Fates.
+**.bin** is a basic format used to store the data in Fire Emblem Awakening and Fire Emblem Fates.
 
 # Structure
 .bin file format is pointer-based. All data are stored in little endian format.
